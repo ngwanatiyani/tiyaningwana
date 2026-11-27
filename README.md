@@ -43,7 +43,9 @@ Project Presentation 3 evidence organised according to the assessment rubric.
 - [Open The Mock Interview Evidence](Mock-Interview/README.md)
 - [Open Video In Browser Player](https://github.com/user-attachments/assets/e5db57bc-2c7c-4a2a-88cf-b46a11843e69)
 
-<video src="https://github.com/user-attachments/assets/e5db57bc-2c7c-4a2a-88cf-b46a11843e69" controls preload="metadata" playsinline width="720" style="max-width: 100%; height: auto;"></video>
+<!-- pages-video-start -->
+https://github.com/user-attachments/assets/e5db57bc-2c7c-4a2a-88cf-b46a11843e69
+<!-- pages-video-end -->
 
 ### 5. Mock Interview Reflection
 
