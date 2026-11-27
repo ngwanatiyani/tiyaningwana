@@ -1,4 +1,4 @@
-# 💼 Selected Project Evidence
+# <img src="https://cdn.simpleicons.org/github/181717" alt="GitHub" width="28" height="28"> Selected Project Evidence
 
 This section presents two software projects that demonstrate my experience with user-interface development, browser-based state management, API integration, data visualisation and application deployment.
 
@@ -6,7 +6,7 @@ This section presents two software projects that demonstrate my experience with 
 
 <a id="lulasearch"></a>
 
-## 1. 🔎 LulaSearch
+## 1. <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="JavaScript" width="22" height="22"> LulaSearch
 
 <p align="left">
   <img src="Images/LulaSearch-Home.png" alt="LulaSearch landing page showing job-vacancy navigation and work-type filters" width="720">
@@ -56,7 +56,7 @@ The application uses a static multi-page structure. `home.html` presents the pub
 
 <a id="moduletracker"></a>
 
-## 2. 🎓 ModuleTracker
+## 2. <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" alt="React" width="22" height="22"> ModuleTracker
 
 <p align="left">
   <img src="Images/ModuleTracker-Home.png" alt="ModuleTracker landing page showing the Academic Success Hub interface" width="720">
@@ -113,4 +113,4 @@ The application is a Vite-powered React single-page application. React Router se
 
 ---
 
-[⬅ Back to the main portfolio](../README.md)
+[Back To The Main Portfolio](../README.md)

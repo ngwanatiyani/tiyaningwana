@@ -1,4 +1,4 @@
-# 👨‍💻 GitHub Student Account Evidence
+# <img src="https://cdn.simpleicons.org/github/181717" alt="GitHub" width="28" height="28"> GitHub Student Account Evidence
 
 ## 1. Account Details
 
@@ -25,4 +25,4 @@ My GitHub account contains academic and personal software projects that demonstr
 
 ---
 
-[⬅ Back to the main portfolio](../README.md)
+[Back To The Main Portfolio](../README.md)

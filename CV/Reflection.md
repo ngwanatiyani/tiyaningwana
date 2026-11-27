@@ -1,4 +1,4 @@
-# ✍️ Reflection On Coding The CV In Markdown
+# <img src="https://cdn.simpleicons.org/markdown/000000" alt="Markdown" width="28" height="28"> Reflection On Coding The CV In Markdown
 
 ## STAR Method
 
@@ -20,5 +20,5 @@ The completed CV is available directly in the repository as a Markdown file. Its
 
 ---
 
-- [View the CV](README.md)
-- [⬅ Back to the main portfolio](../README.md)
+- [View The CV](README.md)
+- [Back To The Main Portfolio](../README.md)

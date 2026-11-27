@@ -1,10 +1,10 @@
-# 💼 Digital Portfolio | Tiyani Ngwana
+# <img src="https://cdn.simpleicons.org/github/181717" alt="GitHub" width="30" height="30"> Digital Portfolio | Tiyani Ngwana
 
-This repository presents my evidence and reflections for **Project Presentation 3**. The structure follows the assessment rubric so that each criterion can be reviewed directly from the repository.
+A structured portfolio of evidence and STAR reflections for **Project Presentation 3**. Each section is separated clearly so that the assessment evidence is easy to locate and review.
 
 ---
 
-## 👤 Student Details
+## <img src="https://cdn.simpleicons.org/github/181717" alt="GitHub" width="24" height="24"> Student Details
 
 - **Student Name And Surname:** Tiyani Ngwana
 - **Student Number:** 231266731
@@ -15,45 +15,44 @@ This repository presents my evidence and reflections for **Project Presentation 
 
 ---
 
-## 📁 Assessment Evidence
+## <img src="https://cdn.simpleicons.org/markdown/000000" alt="Markdown" width="24" height="24"> Assessment Evidence
 
-### 1. 👨‍💻 GitHub Student Account — Evidence
+### 1. <img src="https://cdn.simpleicons.org/github/181717" alt="GitHub" width="20" height="20"> GitHub Student Account — Evidence
 
 - **Public Repositories:** [View My GitHub Account](https://github.com/ngwanatiyani?tab=repositories&q=&type=public&language=&sort=)
 - **Detailed Evidence:** [Open The GitHub Account Evidence](GitHub-Account/README.md)
 
-### 2. 📄 CV Coded Using Markdown Language — Evidence
+<br>
+
+### 2. <img src="https://cdn.simpleicons.org/markdown/000000" alt="Markdown" width="20" height="20"> CV Coded Using Markdown Language — Evidence
 
 - **CV Evidence:** [View My ATS-Friendly Markdown CV](CV/README.md)
 
-### 3. ✍️ Reflection On Coding In Markdown — STAR Method
+<br>
+
+### 3. <img src="https://cdn.simpleicons.org/markdown/000000" alt="Markdown" width="20" height="20"> Reflection On Coding In Markdown — STAR Method
 
 - **STAR Reflection:** [Read My Markdown Coding Reflection](CV/Reflection.md)
 
-### 4. 🎥 Mock Interview Video — Evidence
+<br>
+
+### 4. <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" alt="HTML5" width="20" height="20"> Mock Interview Video — Evidence
 
 - **Detailed Evidence:** [Open The Mock Interview Folder](Mock-Interview/README.md)
 
 <video src="https://github.com/user-attachments/assets/79ede69d-069e-414d-b512-1a38bad33c9a" controls preload="metadata" playsinline width="100%"></video>
 
-### 5. 💬 Reflection On The Mock Interview Video Experience — STAR Method
+<br>
+
+### 5. <img src="https://cdn.simpleicons.org/markdown/000000" alt="Markdown" width="20" height="20"> Reflection On The Mock Interview Video Experience — STAR Method
 
 - **STAR Reflection:** [Read My Mock Interview Reflection](Mock-Interview/Reflection.md)
 
-### 6. 🌐 Published On GitHub Pages — Evidence
-
-- **Published Portfolio:** [Open The GitHub Pages Portfolio](https://ngwanatiyani.github.io/tiyaningwana/)
-- **Detailed Evidence:** [Open The GitHub Pages Evidence](GitHub-Pages/README.md)
-
-### 7. 📝 Reflection On The Use Of GitHub Pages — STAR Method
-
-- **STAR Reflection:** [Read My GitHub Pages Reflection](GitHub-Pages/Reflection.md)
-
 ---
 
-## 🚀 Selected Projects
+## <img src="https://cdn.simpleicons.org/github/181717" alt="GitHub" width="24" height="24"> Selected Projects
 
-### 1. 🔎 LulaSearch
+### 1. <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="JavaScript" width="20" height="20"> LulaSearch
 
 A South African job-search platform that combines vacancy discovery, candidate profiles, saved jobs and market information in one browser-based interface.
 
@@ -61,7 +60,9 @@ A South African job-search platform that combines vacancy discovery, candidate p
 - **Live Website:** [Open LulaSearch](https://lulasearch.netlify.app/home.html)
 - **Source Repository:** [View The LulaSearch Repository](https://github.com/ngwanatiyani/lulasearch_updated)
 
-### 2. 🎓 ModuleTracker
+<br>
+
+### 2. <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" alt="React" width="20" height="20"> ModuleTracker
 
 An academic progress application that helps CPUT students manage assessments, calculate weighted grades and monitor progress towards pass and distinction targets.
 
@@ -70,5 +71,9 @@ An academic progress application that helps CPUT students manage assessments, ca
 - **Source Repository:** [View The ModuleTracker Repository](https://github.com/ngwanatiyani/moduletracker2.0)
 
 ---
+
+<p align="center">
+  <sub>Professional technology icons provided by <a href="https://simpleicons.org/">Simple Icons</a> and <a href="https://devicon.dev/">Devicon</a>.</sub>
+</p>
 
 <p align="center"><strong>Tiyani Ngwana</strong><br>Associate Software Developer</p>

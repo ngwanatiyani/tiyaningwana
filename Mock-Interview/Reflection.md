@@ -1,4 +1,4 @@
-# 💬 Reflection On The Mock Interview Video Experience
+# <img src="https://cdn.simpleicons.org/markdown/000000" alt="Markdown" width="28" height="28"> Reflection On The Mock Interview Video Experience
 
 ## STAR Method
 
@@ -20,5 +20,5 @@ The mock interview now plays directly inside the GitHub portfolio when the asses
 
 ---
 
-- [Watch the mock interview](README.md)
-- [⬅ Back to the main portfolio](../README.md)
+- [Watch The Mock Interview](README.md)
+- [Back To The Main Portfolio](../README.md)
