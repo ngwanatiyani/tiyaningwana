@@ -1,4 +1,4 @@
-# <img src="https://cdn.simpleicons.org/markdown/000000" alt="Markdown" width="28" height="28"> Reflection On The Mock Interview Video Experience
+# Reflection On The Mock Interview Video Experience
 
 ## STAR Method
 

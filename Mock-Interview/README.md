@@ -1,6 +1,6 @@
-# <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" alt="HTML5" width="28" height="28"> Mock Interview Video Evidence
+# Mock Interview Video Evidence
 
-## <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" alt="HTML5" width="22" height="22"> Embedded Recording
+## Embedded Recording
 
 Select **Play** in the player below to watch the mock interview directly on GitHub.
 
@@ -8,7 +8,7 @@ Select **Play** in the player below to watch the mock interview directly on GitH
 
 <br>
 
-## <img src="https://cdn.simpleicons.org/github/181717" alt="GitHub" width="22" height="22"> Playback Details
+## Playback Details
 
 - The recording is hosted as a GitHub video attachment instead of a repository file download.
 - The player provides play, pause, volume and timeline controls.
@@ -19,7 +19,7 @@ If a cached repository page delays the embedded player, open the [Direct GitHub 
 
 <br>
 
-## <img src="https://cdn.simpleicons.org/markdown/000000" alt="Markdown" width="22" height="22"> Reflection
+## Reflection
 
 [Read The Mock Interview STAR Reflection](Reflection.md)
 

@@ -15,7 +15,7 @@ A structured portfolio of evidence and STAR reflections for **Project Presentati
 
 ---
 
-## <img src="https://cdn.simpleicons.org/markdown/000000" alt="Markdown" width="24" height="24"> Assessment Evidence
+## Assessment Evidence
 
 ### 1. <img src="https://cdn.simpleicons.org/github/181717" alt="GitHub" width="20" height="20"> GitHub Student Account 
 
@@ -36,7 +36,7 @@ A structured portfolio of evidence and STAR reflections for **Project Presentati
 
 <br>
 
-### 4. <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" alt="HTML5" width="20" height="20"> Mock Interview Video
+### 4. Mock Interview Video
 
 - **Detailed Evidence:** [Open The Mock Interview Folder](Mock-Interview/README.md)
 
@@ -44,13 +44,13 @@ A structured portfolio of evidence and STAR reflections for **Project Presentati
 
 <br>
 
-### 5. <img src="https://cdn.simpleicons.org/markdown/000000" alt="Markdown" width="20" height="20"> Reflection On The Mock Interview Video Experience 
+### 5. Reflection On The Mock Interview Video Experience
 
 - **STAR Reflection:** [Read My Mock Interview Reflection](Mock-Interview/Reflection.md)
 
 ---
 
-## <img src="https://cdn.simpleicons.org/github/181717" alt="GitHub" width="24" height="24"> Selected Projects
+## Selected Projects
 
 ### 1. <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="JavaScript" width="20" height="20"> LulaSearch
 

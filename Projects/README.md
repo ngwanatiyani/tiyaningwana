@@ -1,4 +1,4 @@
-# <img src="https://cdn.simpleicons.org/github/181717" alt="GitHub" width="28" height="28"> Selected Project Evidence
+# Selected Project Evidence
 
 This section presents two software projects that demonstrate my experience with user-interface development, browser-based state management, API integration, data visualisation and application deployment.
 
