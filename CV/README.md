@@ -5,7 +5,6 @@
 Phone: 067 933 1698<br>
 Email: ngwanatiyanitn@gmail.com<br>
 GitHub: https://github.com/ngwanatiyani<br>
-Portfolio: https://tiyaningwana.studio
 
 ---
 
