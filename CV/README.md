@@ -21,7 +21,7 @@ Final-year ICT Applications Development student and former Software Developer As
 **Delivery And Cloud:** Git, GitHub Actions, Maven, Docker (basic), Render, AWS<br>
 **AI Coding Assistants:** GitHub Copilot, Claude Code, Kiro Enterprise
 
-## Professional Experience
+## Work Experience
 
 ### Software Developer Associate
 
