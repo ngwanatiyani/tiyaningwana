@@ -50,6 +50,19 @@ https://github.com/user-attachments/assets/e5db57bc-2c7c-4a2a-88cf-b46a11843e69
 
 - **STAR Reflection:** [Read My Mock Interview Reflection](Mock-Interview/Reflection.md)
 
+<br>
+
+### 6. Published On GitHub Pages
+
+- **Published Portfolio:** [Open My GitHub Pages Portfolio](https://ngwanatiyani.github.io/tiyaningwana/)
+- **Deployment Evidence:** [View The GitHub Pages Evidence](GitHub-Pages/README.md)
+
+<br>
+
+### 7. Reflection On The Use Of GitHub Pages
+
+- **STAR Reflection:** [Read My GitHub Pages Reflection](GitHub-Pages/Reflection.md)
+
 ---
 
 ## Selected Projects
