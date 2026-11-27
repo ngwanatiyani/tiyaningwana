@@ -4,7 +4,7 @@ A structured portfolio of evidence and STAR reflections for **Project Presentati
 
 ---
 
-## <img src="https://cdn.simpleicons.org/github/181717" alt="GitHub" width="24" height="24"> Student Details
+## Student Details
 
 - **Student Name And Surname:** Tiyani Ngwana
 - **Student Number:** 231266731
