@@ -42,7 +42,7 @@ A structured portfolio of evidence and STAR reflections for **Project Presentati
 
 **Primary Playback:** [Open Video Interview In Browser Player](https://github.com/user-attachments/assets/e5db57bc-2c7c-4a2a-88cf-b46a11843e69)
 
-https://github.com/user-attachments/assets/e5db57bc-2c7c-4a2a-88cf-b46a11843e69
+<video src="https://github.com/user-attachments/assets/e5db57bc-2c7c-4a2a-88cf-b46a11843e69" controls preload="metadata" playsinline width="720" style="max-width: 100%; height: auto;"></video>
 
 <br>
 
