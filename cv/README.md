@@ -1,4 +1,4 @@
-# 📄 Curriculum Vitae
+# Curriculum Vitae
 
 ## Tiyani Ngwana
 
@@ -6,7 +6,7 @@
 
 ---
 
-## Contact
+## 1. Contact
 
 | Contact detail | Information |
 |---|---|
@@ -15,7 +15,7 @@
 | **GitHub** | [github.com/ngwanatiyani](https://github.com/ngwanatiyani) |
 | **Portfolio** | [tiyaningwana.studio](https://tiyaningwana.studio) |
 
-## Professional Overview
+## 2. Professional Overview
 
 Final-year ICT Applications Development student and former Software Developer Associate who enjoys solving problems, building useful applications and taking ownership of my work. Experienced in a team of five building full-stack web applications, investigating reported defects and verifying fixes before closure. Builds with Java, Spring Boot, MySQL and React, and is growing in AWS cloud and AI-assisted development. A continuous learner who thrives in collaborative spaces. Seeking an IT or software development role.
 
@@ -23,51 +23,59 @@ Final-year ICT Applications Development student and former Software Developer As
 |:---:|:---:|:---:|
 | Participants supported as Huawei ICT Ambassador | AWS Card Clash winner, Cape Town | AWS Kiro Startup funding awarded |
 
-## Education
+## 3. Education
 
-### Diploma in ICT: Applications Development
+### 3.1 Diploma in ICT: Applications Development
 
 **Cape Peninsula University of Technology**  
 Final year, concluding December 2026
 
 Software Engineering, Project Management, Database Systems, Machine Learning and Systems Design.
 
-### National Senior Certificate
+### 3.2 National Senior Certificate
 
 **Risinga High School, Giyani, Limpopo**  
 December 2018
 
-## Skills
+## 4. Skills
 
-### Development
+### 4.1 Development
 
 Java, Python (basics), JavaScript, React, Node.js and Spring Boot
 
-### APIs and Data
+### 4.2 APIs and Data
 
 REST APIs, Spring Data JPA, Spring Security, JWT, MySQL and SQL
 
-### Testing
+### 4.3 Testing
 
 JUnit, Selenium, Postman and TestMu AI
 
-### Delivery and Cloud
+### 4.4 Delivery and Cloud
 
 Git, GitHub Actions, Maven, Docker (basics), Render and AWS
 
-### AI Coding Assistants
+### 4.5 AI Coding Assistants
 
 GitHub Copilot, Claude Code and Kiro Enterprise
 
-## Selected Projects
+## 5. Selected Projects
 
-- **LulaSearch:** [Live website](https://lulasearch.netlify.app/home.html) · [Source repository](https://github.com/ngwanatiyani/lulasearch_updated)
-- **ModuleTracker:** [Live website](https://moduletracker.vercel.app/) · [Source repository](https://github.com/ngwanatiyani/moduletracker2.0)
-- **Detailed project evidence:** [View project portfolio](../projects/README.md)
+### 5.1 LulaSearch
 
-## Work Experience
+- [Live website](https://lulasearch.netlify.app/home.html)
+- [Source repository](https://github.com/ngwanatiyani/lulasearch_updated)
 
-### Software Developer Associate
+### 5.2 ModuleTracker
+
+- [Live website](https://moduletracker.vercel.app/)
+- [Source repository](https://github.com/ngwanatiyani/moduletracker2.0)
+
+[View detailed project evidence](../projects/README.md)
+
+## 6. Work Experience
+
+### 6.1 Software Developer Associate
 
 **Capaciti, Cape Town** | September 2025 – February 2026
 
@@ -75,7 +83,7 @@ GitHub Copilot, Claude Code and Kiro Enterprise
 - Conducted code reviews on GitHub and ran preliminary tests before closing incident logs.
 - Investigated software defects and user-reported issues by reproducing errors, recording troubleshooting steps and diagnostic findings, escalating complex incidents and verifying fixes before closure.
 
-### ICT Student Ambassador
+### 6.2 ICT Student Ambassador
 
 **Huawei, Cape Town** | March 2025 – November 2025
 
@@ -83,25 +91,25 @@ GitHub Copilot, Claude Code and Kiro Enterprise
 - Maintained interaction logs, attendance records and action trackers to support data-driven decision-making.
 - Analysed feedback from more than 100 end users, identified operational bottlenecks and compiled structured performance reports for the task team responsible for the Huawei South Africa ICT Academy.
 
-## Certifications
+## 7. Certifications
 
-- **Mastering GenAI for Software Development** — WeThinkCode, June–August 2025
-- **Cloud Service Computing** — Huawei Cloud Micro-Certificate
-- **AWS Solutions Architect** — Preparation in progress
+1. **Mastering GenAI for Software Development** — WeThinkCode, June–August 2025
+2. **Cloud Service Computing** — Huawei Cloud Micro-Certificate
+3. **AWS Solutions Architect** — Preparation in progress
 
-## Hackathons and Recognition
+## 8. Hackathons and Recognition
 
-- Dean's Special Award, Informatics and Design Faculty, Cape Peninsula University of Technology.
-- MICT SETA Western Cape Hackathon winner for a computer vision and IoT solution.
+1. Dean's Special Award, Informatics and Design Faculty, Cape Peninsula University of Technology.
+2. MICT SETA Western Cape Hackathon winner for a computer vision and IoT solution.
 
-## Interests
+## 9. Interests
 
 Cloud computing, software development and applied AI.
 
-## References
+## 10. References
 
-- **Afika Maliwa** — Talent Developer, Capaciti — 021 032 1108
-- **Pauline Matjeke** — Huawei HR — 087 728 0214
+1. **Afika Maliwa** — Talent Developer, Capaciti — 021 032 1108
+2. **Pauline Matjeke** — Huawei HR — 087 728 0214
 
 ---
 
