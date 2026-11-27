@@ -17,26 +17,26 @@ A structured portfolio of evidence and STAR reflections for **Project Presentati
 
 ## <img src="https://cdn.simpleicons.org/markdown/000000" alt="Markdown" width="24" height="24"> Assessment Evidence
 
-### 1. <img src="https://cdn.simpleicons.org/github/181717" alt="GitHub" width="20" height="20"> GitHub Student Account — Evidence
+### 1. <img src="https://cdn.simpleicons.org/github/181717" alt="GitHub" width="20" height="20"> GitHub Student Account 
 
 - **Public Repositories:** [View My GitHub Account](https://github.com/ngwanatiyani?tab=repositories&q=&type=public&language=&sort=)
 - **Detailed Evidence:** [Open The GitHub Account Evidence](GitHub-Account/README.md)
 
 <br>
 
-### 2. <img src="https://cdn.simpleicons.org/markdown/000000" alt="Markdown" width="20" height="20"> CV Coded Using Markdown Language — Evidence
+### 2. <img src="https://cdn.simpleicons.org/markdown/000000" alt="Markdown" width="20" height="20"> CV Coded Using Markdown Language
 
 - **CV Evidence:** [View My ATS-Friendly Markdown CV](CV/README.md)
 
 <br>
 
-### 3. <img src="https://cdn.simpleicons.org/markdown/000000" alt="Markdown" width="20" height="20"> Reflection On Coding In Markdown — STAR Method
+### 3. <img src="https://cdn.simpleicons.org/markdown/000000" alt="Markdown" width="20" height="20"> Reflection On Coding In Markdown 
 
 - **STAR Reflection:** [Read My Markdown Coding Reflection](CV/Reflection.md)
 
 <br>
 
-### 4. <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" alt="HTML5" width="20" height="20"> Mock Interview Video — Evidence
+### 4. <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" alt="HTML5" width="20" height="20"> Mock Interview Video
 
 - **Detailed Evidence:** [Open The Mock Interview Folder](Mock-Interview/README.md)
 
@@ -44,7 +44,7 @@ A structured portfolio of evidence and STAR reflections for **Project Presentati
 
 <br>
 
-### 5. <img src="https://cdn.simpleicons.org/markdown/000000" alt="Markdown" width="20" height="20"> Reflection On The Mock Interview Video Experience — STAR Method
+### 5. <img src="https://cdn.simpleicons.org/markdown/000000" alt="Markdown" width="20" height="20"> Reflection On The Mock Interview Video Experience 
 
 - **STAR Reflection:** [Read My Mock Interview Reflection](Mock-Interview/Reflection.md)
 
