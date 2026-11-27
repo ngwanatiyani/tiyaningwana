@@ -6,9 +6,9 @@ Select **Play** in the player below to watch the mock interview directly on GitH
 
 **Primary Playback:** [Open Video Interview In Browser Player](https://github.com/user-attachments/assets/e5db57bc-2c7c-4a2a-88cf-b46a11843e69)
 
-The video is displayed below with browser playback controls:
+GitHub's native attachment player is displayed below:
 
-<video src="https://github.com/user-attachments/assets/e5db57bc-2c7c-4a2a-88cf-b46a11843e69" controls preload="metadata" playsinline width="720" style="max-width: 100%; height: auto;"></video>
+https://github.com/user-attachments/assets/e5db57bc-2c7c-4a2a-88cf-b46a11843e69
 
 <br>
 
