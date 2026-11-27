@@ -2,7 +2,7 @@
 
 The mock interview recording is embedded below. Select the **Play** button in the video player to watch it directly on GitHub.
 
-<video src="https://github.com/user-attachments/assets/c8071eda-89f0-471f-bb93-4724e39936f6" controls width="100%"></video>
+<video src="https://github.com/user-attachments/assets/79ede69d-069e-414d-b512-1a38bad33c9a" controls width="100%"></video>
 
 ## Evidence File
 
