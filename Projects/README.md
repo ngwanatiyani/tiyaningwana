@@ -1,13 +1,15 @@
-# Selected Project Evidence
+# 💼 Selected Project Evidence
 
 This section presents two software projects that demonstrate my experience with user-interface development, browser-based state management, API integration, data visualisation and application deployment.
 
 ---
 
-## 1. LulaSearch
+<a id="lulasearch"></a>
+
+## 1. 🔎 LulaSearch
 
 <p align="left">
-  <img src="images/lulasearch-home.png" alt="LulaSearch landing page showing job-vacancy navigation and work-type filters" width="720">
+  <img src="Images/LulaSearch-Home.png" alt="LulaSearch landing page showing job-vacancy navigation and work-type filters" width="720">
 </p>
 
 ### 1.1 Project Overview
@@ -52,10 +54,12 @@ The application uses a static multi-page structure. `home.html` presents the pub
 
 ---
 
-## 2. ModuleTracker
+<a id="moduletracker"></a>
+
+## 2. 🎓 ModuleTracker
 
 <p align="left">
-  <img src="images/moduletracker-home.png" alt="ModuleTracker landing page showing the Academic Success Hub interface" width="720">
+  <img src="Images/ModuleTracker-Home.png" alt="ModuleTracker landing page showing the Academic Success Hub interface" width="720">
 </p>
 
 ### 2.1 Project Overview

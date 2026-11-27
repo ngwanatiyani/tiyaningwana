@@ -1,4 +1,4 @@
-# GitHub Pages Evidence
+# 🌐 GitHub Pages Evidence
 
 ## 1. Published Portfolio
 
@@ -34,5 +34,5 @@ The live URL provides public evidence that the Markdown portfolio is published t
 
 ---
 
-- [Read the GitHub Pages reflection](reflection.md)
-- [⬅ Back to the main portfolio](../README.md)
+- [Read The GitHub Pages Reflection](Reflection.md)
+- [Back To The Main Portfolio](../README.md)

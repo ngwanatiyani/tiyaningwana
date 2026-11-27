@@ -1,22 +1,24 @@
-# Mock Interview Video Evidence
+# 🎥 Mock Interview Video Evidence
 
-## 1. Embedded Recording
+## ▶️ Embedded Recording
 
-Select the **Play** button in the video player below to watch the mock interview directly on GitHub.
+Select the **Play** button in the player below to watch the mock interview directly on GitHub.
 
-<video src="https://github.com/user-attachments/assets/79ede69d-069e-414d-b512-1a38bad33c9a" controls width="100%"></video>
+<video src="https://github.com/user-attachments/assets/79ede69d-069e-414d-b512-1a38bad33c9a" controls preload="metadata" playsinline width="100%"></video>
 
-## 2. Evidence Description
+## ✅ Playback Details
 
-1. The recording is embedded as a GitHub-hosted video attachment.
-2. The player provides play, pause, volume and timeline controls.
-3. The video uses browser-compatible H.264 video and AAC audio.
-4. A repository copy is retained at [`mock-interview.mp4`](mock-interview.mp4) as backup evidence.
+- The recording is hosted as a GitHub video attachment rather than a repository download.
+- The player provides play, pause, volume and timeline controls.
+- The video uses browser-compatible H.264 video and AAC audio.
+- GitHub serves the recording as `video/mp4` with byte-range support for streamed playback.
 
-## 3. Reflection
+If the embedded player does not start because of browser caching, open the [Direct GitHub Video Player](https://github.com/user-attachments/assets/79ede69d-069e-414d-b512-1a38bad33c9a) and press Play.
 
-- [Read the mock interview STAR reflection](reflection.md)
+## 💬 Reflection
+
+[Read The Mock Interview STAR Reflection](Reflection.md)
 
 ---
 
-[⬅ Back to the main portfolio](../README.md)
+[Back To The Main Portfolio](../README.md)
