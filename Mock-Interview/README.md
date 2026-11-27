@@ -4,7 +4,7 @@
 
 Select **Play** in the player below to watch the mock interview directly on GitHub.
 
-https://github.com/user-attachments/assets/7ccfb60d-b1bc-432b-9f14-bd4258316d8f
+<video src="https://github.com/user-attachments/assets/e5db57bc-2c7c-4a2a-88cf-b46a11843e69" controls preload="metadata" width="720"></video>
 
 <br>
 
@@ -15,7 +15,7 @@ https://github.com/user-attachments/assets/7ccfb60d-b1bc-432b-9f14-bd4258316d8f
 - The video uses browser-compatible H.264 video and AAC audio.
 - GitHub serves the recording as `video/mp4` with byte-range support for streamed playback.
 
-If a cached repository page delays the embedded player, open the [Direct GitHub Video Player](https://github.com/user-attachments/assets/7ccfb60d-b1bc-432b-9f14-bd4258316d8f) and select Play.
+If a cached repository page delays the embedded player, open the [Direct GitHub Video Player](https://github.com/user-attachments/assets/e5db57bc-2c7c-4a2a-88cf-b46a11843e69) and select Play.
 
 <br>
 

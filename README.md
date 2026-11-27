@@ -40,7 +40,7 @@ A structured portfolio of evidence and STAR reflections for **Project Presentati
 
 - **Detailed Evidence:** [Open The Mock Interview Folder](Mock-Interview/README.md)
 
-https://github.com/user-attachments/assets/7ccfb60d-b1bc-432b-9f14-bd4258316d8f
+<video src="https://github.com/user-attachments/assets/e5db57bc-2c7c-4a2a-88cf-b46a11843e69" controls preload="metadata" width="720"></video>
 
 <br>
 

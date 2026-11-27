@@ -60,23 +60,17 @@ Detailed Project Evidence: [Projects Portfolio](../Projects/README.md)
 
 ## Education
 
+### National Senior Certificate
+
+**Risinga High School | Giyani, Limpopo**<br>
+Completed December 2018
+
 ### Diploma In ICT: Applications Development
 
 **Cape Peninsula University Of Technology**<br>
 Final Year, Concluding December 2026
 
 Relevant Subjects: Software Engineering, Project Management, Database Systems, Machine Learning, Systems Design
-
-### National Senior Certificate
-
-**Risinga High School | Giyani, Limpopo**<br>
-Completed December 2018
-
-## Certifications
-
-- **Mastering GenAI For Software Development** — WeThinkCode, June–August 2025
-- **Cloud Service Computing** — Huawei Cloud Micro-Certificate
-- **AWS Solutions Architect** — Preparation In Progress
 
 ## Achievements
 
