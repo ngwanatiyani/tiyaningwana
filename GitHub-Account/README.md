@@ -1,27 +1,14 @@
 # <img src="https://cdn.simpleicons.org/github/181717" alt="GitHub" width="28" height="28"> GitHub Student Account Evidence
 
-## 1. Account Details
+**Rubric Requirement:** Provide evidence of an active GitHub student account.
 
-| Evidence item | Link |
-|---|---|
-| **GitHub username** | `ngwanatiyani` |
-| **Public repositories** | [View public repositories](https://github.com/ngwanatiyani?tab=repositories&q=&type=public&language=&sort=) |
-| **Digital portfolio repository** | [View this portfolio](https://github.com/ngwanatiyani/tiyaningwana) |
+## Evidence
 
-## 2. Evidence Description
+- **Username:** `ngwanatiyani`
+- [View Public Repositories](https://github.com/ngwanatiyani?tab=repositories&q=&type=public&language=&sort=)
+- [View Digital Portfolio Repository](https://github.com/ngwanatiyani/tiyaningwana)
 
-My GitHub account contains academic and personal software projects that demonstrate my use of:
-
-1. Git for source-code version control.
-2. GitHub repositories for organising project work.
-3. GitHub Flavoured Markdown for technical documentation.
-4. Commit history for tracking changes and improvements.
-5. Repository links for sharing source code and portfolio evidence.
-
-## 3. Selected Public Work
-
-- [ModuleTracker](https://github.com/ngwanatiyani/moduletracker2.0)
-- [Digital Portfolio](https://github.com/ngwanatiyani/tiyaningwana)
+The account shows the use of repositories, Git version control and Markdown documentation.
 
 ---
 
