@@ -26,7 +26,7 @@ A structured portfolio of evidence and STAR reflections for **Project Presentati
 
 ### 2. <img src="https://cdn.simpleicons.org/markdown/000000" alt="Markdown" width="20" height="20"> CV Coded Using Markdown Language
 
-- **CV Evidence:** [View My ATS-Friendly Markdown CV](CV/README.md)
+- **CV Evidence:** [View My CV](CV/README.md)
 
 <br>
 
@@ -78,4 +78,3 @@ An academic progress application that helps CPUT students manage assessments, ca
   <sub>Professional technology icons provided by <a href="https://simpleicons.org/">Simple Icons</a> and <a href="https://devicon.dev/">Devicon</a>.</sub>
 </p>
 
-<p align="center"><strong>Tiyani Ngwana</strong><br>Associate Software Developer</p>
