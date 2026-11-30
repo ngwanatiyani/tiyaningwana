@@ -1,0 +1,651 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Tiyani Ngwana's Project Presentation 3 digital portfolio.">
+  <title>Digital Portfolio | Tiyani Ngwana</title>
+  <style>
+    :root {
+      --ink: #162033;
+      --muted: #5d6879;
+      --line: #dfe5ed;
+      --panel: #ffffff;
+      --canvas: #f4f7fb;
+      --navy: #102a43;
+      --blue: #1769aa;
+      --soft-blue: #eef6ff;
+      --green: #158467;
+      --shadow: 0 16px 42px rgba(16, 42, 67, 0.08);
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--canvas);
+      font-family: Inter, ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      font-size: 16px;
+      line-height: 1.72;
+    }
+
+    .page {
+      width: min(1100px, calc(100% - 32px));
+      margin: 32px auto 72px;
+    }
+
+    .hero {
+      padding: clamp(38px, 7vw, 72px);
+      color: #ffffff;
+      background: linear-gradient(135deg, #0d2238 0%, #174f7d 62%, #1c7a87 100%);
+      border-radius: 24px;
+      box-shadow: var(--shadow);
+    }
+
+    .brand-line,
+    .section-title,
+    .project-title {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .brand-line img { width: 34px; height: 34px; filter: brightness(0) invert(1); }
+    .section-title img { width: 25px; height: 25px; }
+    .project-title img { width: 24px; height: 24px; }
+
+    .eyebrow {
+      margin: 0 0 14px;
+      color: #bfe8f2;
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+    }
+
+    h1, h2, h3, h4 { margin-top: 0; line-height: 1.2; }
+    h1 { margin-bottom: 14px; font-size: clamp(2.35rem, 7vw, 4.7rem); letter-spacing: -0.045em; }
+    h2 { margin-bottom: 0; font-size: clamp(1.6rem, 4vw, 2.2rem); letter-spacing: -0.025em; }
+    h3 { margin-bottom: 12px; font-size: 1.22rem; }
+    h4 { margin-bottom: 8px; font-size: 1rem; }
+
+    p { margin: 0 0 16px; }
+    p:last-child { margin-bottom: 0; }
+
+    .hero-copy {
+      max-width: 760px;
+      margin: 0;
+      color: #e3eef7;
+      font-size: clamp(1.05rem, 2vw, 1.24rem);
+    }
+
+    .student-grid,
+    .stat-grid,
+    .skill-grid,
+    .reflection-grid,
+    .evidence-grid {
+      display: grid;
+      gap: 16px;
+    }
+
+    .student-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: 34px; }
+    .stat-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .skill-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .reflection-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .evidence-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+
+    .student-item {
+      padding: 16px 18px;
+      background: rgba(255, 255, 255, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: 14px;
+    }
+
+    .label {
+      display: block;
+      margin-bottom: 4px;
+      color: #bcd1e2;
+      font-size: 0.72rem;
+      font-weight: 800;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+    }
+
+    .section {
+      margin-top: 30px;
+      padding: clamp(28px, 5vw, 54px);
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      box-shadow: var(--shadow);
+    }
+
+    .section-head {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+      margin-bottom: 28px;
+      padding-bottom: 22px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .section-number {
+      display: grid;
+      flex: 0 0 42px;
+      width: 42px;
+      height: 42px;
+      color: #ffffff;
+      background: var(--navy);
+      border-radius: 12px;
+      place-items: center;
+      font-weight: 800;
+    }
+
+    .requirement {
+      margin: 8px 0 0;
+      color: var(--muted);
+    }
+
+    .mini-title {
+      margin: 34px 0 18px;
+      color: var(--navy);
+      font-size: 1.05rem;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+    }
+
+    .evidence-card,
+    .skill-card,
+    .reflection-card,
+    .stat,
+    .project-meta {
+      padding: 20px;
+      background: #f9fbfd;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+    }
+
+    .evidence-card strong,
+    .stat strong {
+      display: block;
+      margin-bottom: 4px;
+      color: var(--navy);
+    }
+
+    .plain-url,
+    code {
+      overflow-wrap: anywhere;
+      color: #245679;
+      font-family: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
+      font-size: 0.9rem;
+    }
+
+    .contact-line {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 24px;
+      margin: 18px 0 28px;
+      color: var(--muted);
+    }
+
+    .contact-line span { white-space: nowrap; }
+
+    .stat { text-align: center; }
+    .stat strong { font-size: 1.55rem; }
+    .stat span { color: var(--muted); font-size: 0.92rem; }
+
+    .skill-card h4 { color: var(--navy); }
+    .skill-card p { color: var(--muted); }
+
+    .timeline-item {
+      position: relative;
+      margin-left: 8px;
+      padding: 0 0 30px 28px;
+      border-left: 2px solid #d7e5f1;
+    }
+
+    .timeline-item:last-child { padding-bottom: 0; }
+    .timeline-item::before {
+      position: absolute;
+      top: 4px;
+      left: -7px;
+      width: 12px;
+      height: 12px;
+      content: "";
+      background: var(--blue);
+      border: 3px solid #ffffff;
+      border-radius: 50%;
+      box-shadow: 0 0 0 2px var(--blue);
+    }
+
+    .role-meta { margin-top: -5px; color: var(--muted); font-weight: 600; }
+
+    ul { margin: 10px 0 0; padding-left: 21px; }
+    li { margin-bottom: 8px; }
+
+    .reflection-card h3 { color: var(--blue); }
+    .reflection-card p { color: #344154; }
+
+    .video-shell {
+      padding: 14px;
+      background: #09131f;
+      border-radius: 18px;
+      box-shadow: 0 18px 38px rgba(9, 19, 31, 0.2);
+    }
+
+    video {
+      display: block;
+      width: 100%;
+      max-height: 620px;
+      background: #000000;
+      border-radius: 12px;
+    }
+
+    .project {
+      padding-top: 8px;
+    }
+
+    .project + .project {
+      margin-top: 46px;
+      padding-top: 46px;
+      border-top: 1px solid var(--line);
+    }
+
+    .project-image {
+      display: block;
+      width: 100%;
+      margin: 20px 0 24px;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      box-shadow: 0 10px 28px rgba(16, 42, 67, 0.1);
+    }
+
+    .feature-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px 28px;
+      margin: 18px 0;
+    }
+
+    .feature-grid div {
+      padding: 12px 0;
+      border-bottom: 1px solid #edf1f5;
+    }
+
+    .tech-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 9px;
+      margin-top: 16px;
+    }
+
+    .tech-list span {
+      padding: 7px 11px;
+      color: #25465f;
+      background: var(--soft-blue);
+      border: 1px solid #d8e9f8;
+      border-radius: 999px;
+      font-size: 0.88rem;
+      font-weight: 700;
+    }
+
+    .footer {
+      margin-top: 34px;
+      padding: 28px;
+      color: var(--muted);
+      text-align: center;
+    }
+
+    .footer strong { color: var(--navy); }
+
+    @media (max-width: 760px) {
+      .page { width: min(100% - 20px, 1100px); margin-top: 10px; }
+      .hero, .section { border-radius: 16px; }
+      .student-grid, .stat-grid, .skill-grid, .reflection-grid, .evidence-grid, .feature-grid { grid-template-columns: 1fr; }
+      .section-head { gap: 12px; }
+      .section-number { flex-basis: 38px; width: 38px; height: 38px; }
+      .contact-line { flex-direction: column; gap: 6px; }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <header class="hero">
+      <p class="eyebrow">Project Presentation 3</p>
+      <div class="brand-line">
+        <img src="https://cdn.simpleicons.org/github/ffffff" alt="GitHub">
+        <h1>Digital Portfolio</h1>
+      </div>
+      <p class="hero-copy">A complete, one-page record of my work readiness, professional experience, reflections and software projects.</p>
+
+      <div class="student-grid">
+        <div class="student-item"><span class="label">Student</span>Tiyani Ngwana</div>
+        <div class="student-item"><span class="label">Student Number</span>231266731</div>
+        <div class="student-item"><span class="label">Institution</span>Cape Peninsula University of Technology</div>
+        <div class="student-item"><span class="label">Qualification</span>Diploma in ICT: Applications Development</div>
+        <div class="student-item"><span class="label">Module</span>Project Presentation 3</div>
+        <div class="student-item"><span class="label">Module Code</span>PRP372S</div>
+      </div>
+    </header>
+
+    <section class="section" id="github-account">
+      <div class="section-head">
+        <span class="section-number">1</span>
+        <div>
+          <div class="section-title">
+            <img src="https://cdn.simpleicons.org/github/181717" alt="GitHub">
+            <h2>GitHub Student Account</h2>
+          </div>
+          <p class="requirement">Evidence of an active GitHub account used for source control, documentation and project delivery.</p>
+        </div>
+      </div>
+
+      <div class="evidence-grid">
+        <div class="evidence-card">
+          <strong>GitHub Username</strong>
+          <span class="plain-url">ngwanatiyani</span>
+        </div>
+        <div class="evidence-card">
+          <strong>Public Repositories</strong>
+          <span class="plain-url">github.com/ngwanatiyani?tab=repositories&amp;type=public</span>
+        </div>
+        <div class="evidence-card">
+          <strong>Portfolio Repository</strong>
+          <span class="plain-url">github.com/ngwanatiyani/tiyaningwana</span>
+        </div>
+        <div class="evidence-card">
+          <strong>Evidence</strong>
+          Git repositories, commit history and Markdown documentation.
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="cv">
+      <div class="section-head">
+        <span class="section-number">2</span>
+        <div>
+          <div class="section-title">
+            <img src="https://cdn.simpleicons.org/markdown/000000" alt="Markdown">
+            <h2>CV Coded In Markdown</h2>
+          </div>
+          <p class="requirement">A professional, ATS-friendly CV written in Markdown.</p>
+        </div>
+      </div>
+
+      <h3>Tiyani Ngwana</h3>
+      <p><strong>Associate Software Developer</strong></p>
+      <div class="contact-line">
+        <span>067 933 1698</span>
+        <span>ngwanatiyanitn@gmail.com</span>
+        <span>github.com/ngwanatiyani</span>
+      </div>
+
+      <h3 class="mini-title">Summary</h3>
+      <p>Final-year ICT Applications Development student and former Software Developer Associate with experience building full-stack web applications, investigating reported defects and verifying fixes before closure. Skilled in Java, Spring Boot, MySQL, React, Node.js and REST APIs. Experienced in Git-based collaboration, preliminary software testing and technical support. Developing further capability in AWS cloud services and AI-assisted development. Seeking an IT or software development role where I can contribute practical problem-solving, reliable delivery and continuous learning.</p>
+
+      <div class="stat-grid">
+        <div class="stat"><strong>100+</strong><span>Participants Supported</span></div>
+        <div class="stat"><strong>3×</strong><span>AWS Card Clash Winner</span></div>
+        <div class="stat"><strong>12 Months</strong><span>AWS Kiro Startup Funding</span></div>
+      </div>
+
+      <h3 class="mini-title">Core Skills</h3>
+      <div class="skill-grid">
+        <div class="skill-card"><h4>Development</h4><p>Java, Python, JavaScript, React, Node.js, Spring Boot</p></div>
+        <div class="skill-card"><h4>APIs And Data</h4><p>REST APIs, Spring Data JPA, Spring Security, JWT, MySQL, SQL</p></div>
+        <div class="skill-card"><h4>Testing</h4><p>JUnit, Selenium, Postman, TestMu AI</p></div>
+        <div class="skill-card"><h4>Delivery And Cloud</h4><p>Git, GitHub Actions, Maven, Docker, Render, AWS</p></div>
+        <div class="skill-card"><h4>AI Coding Assistants</h4><p>GitHub Copilot, Claude Code, Kiro Enterprise</p></div>
+      </div>
+
+      <h3 class="mini-title">Work Experience</h3>
+      <div class="timeline-item">
+        <h3>Software Developer Associate</h3>
+        <p class="role-meta">Capaciti | Cape Town | September 2025 – February 2026</p>
+        <ul>
+          <li>Developed full-stack web applications in a five-person team using Java, React, Node.js, Vite, SQL, Git and GitHub.</li>
+          <li>Reviewed code and completed preliminary tests before closing incident logs.</li>
+          <li>Reproduced software defects and documented troubleshooting steps and diagnostic findings.</li>
+          <li>Escalated complex incidents and verified implemented fixes before closure.</li>
+        </ul>
+      </div>
+      <div class="timeline-item">
+        <h3>ICT Student Ambassador</h3>
+        <p class="role-meta">Huawei | Cape Town | March 2025 – November 2025</p>
+        <ul>
+          <li>Supported more than 100 participants with technical training enquiries and access requirements.</li>
+          <li>Maintained interaction logs, attendance records and action trackers.</li>
+          <li>Analysed user feedback, identified bottlenecks and compiled performance reports.</li>
+        </ul>
+      </div>
+
+      <h3 class="mini-title">Education</h3>
+      <div class="timeline-item">
+        <h3>National Senior Certificate</h3>
+        <p class="role-meta">Risinga High School | Giyani, Limpopo | December 2018</p>
+      </div>
+      <div class="timeline-item">
+        <h3>Diploma In ICT: Applications Development</h3>
+        <p class="role-meta">Cape Peninsula University Of Technology | Final Year, Concluding December 2026</p>
+        <p>Software Engineering, Project Management, Database Systems, Machine Learning and Systems Design.</p>
+      </div>
+
+      <h3 class="mini-title">Achievements</h3>
+      <ul>
+        <li>Dean's Special Award, Faculty of Informatics and Design.</li>
+        <li>MICT SETA Western Cape Hackathon winner for a computer vision and IoT solution.</li>
+        <li>Supported more than 100 Huawei ICT Academy participants.</li>
+      </ul>
+
+      <h3 class="mini-title">References</h3>
+      <p><strong>Afika Maliwa</strong> — Talent Developer, Capaciti — 021 032 1108</p>
+      <p><strong>Pauline Matjeke</strong> — Huawei HR — 087 728 0214</p>
+    </section>
+
+    <section class="section" id="cv-reflection">
+      <div class="section-head">
+        <span class="section-number">3</span>
+        <div>
+          <div class="section-title">
+            <img src="https://cdn.simpleicons.org/markdown/000000" alt="Markdown">
+            <h2>Markdown Coding Reflection</h2>
+          </div>
+          <p class="requirement">Reflection on coding the CV using the STAR method.</p>
+        </div>
+      </div>
+
+      <div class="reflection-grid">
+        <article class="reflection-card">
+          <h3>Situation</h3>
+          <p>I needed to combine my education, technical skills, experience, projects and achievements into a professional digital CV. The document had to work inside GitHub and remain easy for recruiters and applicant tracking systems to read.</p>
+        </article>
+        <article class="reflection-card">
+          <h3>Task</h3>
+          <p>I had to create a concise Markdown CV with a single-column structure, standard headings, relevant technical keywords and clear evidence of practical work.</p>
+        </article>
+        <article class="reflection-card">
+          <h3>Action</h3>
+          <p>I removed tables, graphics and numbering from the CV. I used ATS-friendly headings, plain-text contact details, action-led experience bullets and searchable technology terms. I separated projects, placed high school before university and retained measurable achievements.</p>
+        </article>
+        <article class="reflection-card">
+          <h3>Result</h3>
+          <p>The CV is now easy for both ATS software and human reviewers to scan. It communicates my skills and experience clearly and can be updated as I complete my diploma and gain more professional experience.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="interview-video">
+      <div class="section-head">
+        <span class="section-number">4</span>
+        <div>
+          <h2>Mock Interview Video</h2>
+          <p class="requirement">A playable mock interview recording.</p>
+        </div>
+      </div>
+
+      <div class="video-shell">
+        <video src="https://github.com/user-attachments/assets/e5db57bc-2c7c-4a2a-88cf-b46a11843e69" controls preload="metadata" playsinline></video>
+      </div>
+    </section>
+
+    <section class="section" id="interview-reflection">
+      <div class="section-head">
+        <span class="section-number">5</span>
+        <div>
+          <h2>Mock Interview Reflection</h2>
+          <p class="requirement">Reflection on the mock interview experience using the STAR method.</p>
+        </div>
+      </div>
+
+      <div class="reflection-grid">
+        <article class="reflection-card">
+          <h3>Situation</h3>
+          <p>I completed a recorded mock interview to practise presenting my education, software development experience and technical knowledge. Earlier submissions also showed that the evidence needed a reliable embedded player.</p>
+        </article>
+        <article class="reflection-card">
+          <h3>Task</h3>
+          <p>I needed to connect answers to practical examples from Capaciti, Huawei, LulaSearch and ModuleTracker while making the final recording play directly inside the portfolio.</p>
+        </article>
+        <article class="reflection-card">
+          <h3>Action</h3>
+          <p>I reviewed the recording for clarity and concision, then repaired the MP4 structure so its duration loads immediately. I preserved the 16:9 view, added fast-start metadata and used a GitHub-hosted H.264 and AAC video attachment.</p>
+        </article>
+        <article class="reflection-card">
+          <h3>Result</h3>
+          <p>The recording now loads with its correct duration and streams through visible player controls. I also learned to structure future answers around context, personal action and measurable results.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="pages-evidence">
+      <div class="section-head">
+        <span class="section-number">6</span>
+        <div>
+          <div class="section-title">
+            <img src="https://cdn.simpleicons.org/githubpages/222222" alt="GitHub Pages">
+            <h2>Published On GitHub Pages</h2>
+          </div>
+          <p class="requirement">Evidence of a working portfolio published through GitHub Pages.</p>
+        </div>
+      </div>
+
+      <div class="evidence-grid">
+        <div class="evidence-card"><strong>Live Portfolio</strong><span class="plain-url">ngwanatiyani.github.io/tiyaningwana/</span></div>
+        <div class="evidence-card"><strong>Source Branch</strong><code>main</code></div>
+        <div class="evidence-card"><strong>Build System</strong>Jekyll through GitHub Actions</div>
+        <div class="evidence-card"><strong>Workflow</strong><code>.github/workflows/jekyll-gh-pages.yml</code></div>
+      </div>
+      <p style="margin-top: 20px;">The workflow checks out the repository, configures Pages, builds the portfolio, uploads the site artifact and deploys it to the <code>github-pages</code> environment.</p>
+    </section>
+
+    <section class="section" id="pages-reflection">
+      <div class="section-head">
+        <span class="section-number">7</span>
+        <div>
+          <div class="section-title">
+            <img src="https://cdn.simpleicons.org/githubpages/222222" alt="GitHub Pages">
+            <h2>GitHub Pages Reflection</h2>
+          </div>
+          <p class="requirement">Reflection on using GitHub Pages using the STAR method.</p>
+        </div>
+      </div>
+
+      <div class="reflection-grid">
+        <article class="reflection-card">
+          <h3>Situation</h3>
+          <p>The assessment required a public portfolio containing the Markdown CV, reflections, interview evidence and projects. The site also needed a repeatable deployment process.</p>
+        </article>
+        <article class="reflection-card">
+          <h3>Task</h3>
+          <p>I had to publish a stable public site from the repository and ensure future changes to the main branch could update the portfolio reliably.</p>
+        </article>
+        <article class="reflection-card">
+          <h3>Action</h3>
+          <p>I configured a GitHub Actions workflow that checks out the repository, builds the site with Jekyll, uploads the artifact and deploys it with limited Pages permissions. I then verified the live content and video.</p>
+        </article>
+        <article class="reflection-card">
+          <h3>Result</h3>
+          <p>The portfolio is available from a stable public address and the repository remains its source of truth. I gained practical experience with Jekyll, workflow permissions, artifacts and deployment verification.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="section-head">
+        <span class="section-number">8</span>
+        <div>
+          <h2>Selected Projects</h2>
+          <p class="requirement">Practical software evidence demonstrating frontend development, data handling and deployment.</p>
+        </div>
+      </div>
+
+      <article class="project">
+        <div class="project-title">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="JavaScript">
+          <h2>LulaSearch</h2>
+        </div>
+        <img class="project-image" src="Projects/Images/LulaSearch-Home.png" alt="LulaSearch job-search landing page">
+        <p>LulaSearch is a browser-based job-search platform focused on South African employment opportunities. It combines vacancy discovery, candidate profiles, saved jobs and market information in one interface.</p>
+
+        <h3 class="mini-title">Main Features</h3>
+        <div class="feature-grid">
+          <div><strong>Job Search</strong><br>Title, location and minimum salary filters.</div>
+          <div><strong>Vacancy Data</strong><br>South African jobs from the Adzuna API.</div>
+          <div><strong>Candidate Profiles</strong><br>Qualifications and location details.</div>
+          <div><strong>Saved Jobs</strong><br>Stored vacancy titles and application links.</div>
+          <div><strong>Market Insights</strong><br>Salary and regional-demand summaries.</div>
+          <div><strong>Responsive UI</strong><br>Landing, registration, login and dashboard views.</div>
+        </div>
+
+        <h3 class="mini-title">Technologies</h3>
+        <div class="tech-list">
+          <span>HTML5</span><span>CSS</span><span>Tailwind CSS</span><span>JavaScript</span><span>Adzuna REST API</span><span>Logo.dev</span><span>localStorage</span><span>Netlify</span>
+        </div>
+
+        <div class="project-meta" style="margin-top: 22px;">
+          <strong>Live:</strong> <span class="plain-url">lulasearch.netlify.app/home.html</span><br>
+          <strong>Source:</strong> <span class="plain-url">github.com/ngwanatiyani/lulasearch_updated</span>
+        </div>
+      </article>
+
+      <article class="project">
+        <div class="project-title">
+          <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" alt="React">
+          <h2>ModuleTracker</h2>
+        </div>
+        <img class="project-image" src="Projects/Images/ModuleTracker-Home.png" alt="ModuleTracker academic success dashboard landing page">
+        <p>ModuleTracker is an academic progress application designed for CPUT Applications Development students. It organises assessments, calculates weighted performance and projects marks required for academic targets.</p>
+
+        <h3 class="mini-title">Main Features</h3>
+        <div class="feature-grid">
+          <div><strong>Module Tracking</strong><br>Modules, terms and assessments.</div>
+          <div><strong>Grade Calculations</strong><br>Weighted averages and validation.</div>
+          <div><strong>Target Projections</strong><br>Pass and distinction requirements.</div>
+          <div><strong>Performance Dashboard</strong><br>Statistics and visual summaries.</div>
+          <div><strong>Study Support</strong><br>Study tips and tutoring requests.</div>
+          <div><strong>Chat Support</strong><br>Embedded Dialogflow messenger.</div>
+        </div>
+
+        <h3 class="mini-title">Technologies</h3>
+        <div class="tech-list">
+          <span>React 18</span><span>TypeScript</span><span>Vite</span><span>Tailwind CSS</span><span>Radix UI</span><span>React Router</span><span>Recharts</span><span>React Hook Form</span><span>Zod</span><span>Dialogflow</span><span>Supabase</span><span>Vercel</span>
+        </div>
+
+        <div class="project-meta" style="margin-top: 22px;">
+          <strong>Live:</strong> <span class="plain-url">moduletracker.vercel.app</span><br>
+          <strong>Source:</strong> <span class="plain-url">github.com/ngwanatiyani/moduletracker2.0</span>
+        </div>
+      </article>
+    </section>
+
+    <footer class="footer">
+      <strong>Tiyani Ngwana</strong><br>
+      Associate Software Developer<br>
+      Technology icons supplied by Simple Icons and Devicon.
+    </footer>
+  </main>
+</body>
+</html>
