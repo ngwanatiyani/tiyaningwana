@@ -5,10 +5,6 @@ title: Digital Portfolio | Tiyani Ngwana
 
 <span id="top"></span>
 
-# 💼 Digital Portfolio | Tiyani Ngwana
-
-> Project Presentation 3 evidence organised according to the assessment rubric.
-
 ## 👤 Student Details
 
 - **Name:** Tiyani Ngwana
@@ -59,8 +55,8 @@ The account demonstrates the use of Git repositories, commit history, version co
 
 **Associate Software Developer**
 
-**Phone:** 067 933 1698  
-**Email:** ngwanatiyanitn@gmail.com  
+**Phone:** 067 933 1698<br>
+**Email:** 231266731@mycput.ac.za<br>
 **GitHub:** github.com/ngwanatiyani
 
 ### Summary
@@ -304,8 +300,3 @@ ModuleTracker is an academic progress application designed for CPUT Applications
 </div>
 
 <p class="back-top"><a href="#top">Back To Top</a></p>
-
----
-
-**Tiyani Ngwana**  
-Associate Software Developer

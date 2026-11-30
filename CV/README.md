@@ -3,7 +3,7 @@
 **Associate Software Developer**
 
 Phone: 067 933 1698<br>
-Email: ngwanatiyanitn@gmail.com<br>
+Email: 231266731@mycput.ac.za<br>
 GitHub: https://github.com/ngwanatiyani<br>
 
 ---

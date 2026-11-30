@@ -15,6 +15,10 @@ body {
   background: #ffffff;
 }
 
+.site-footer {
+  display: none;
+}
+
 .page-header {
   width: 100%;
   padding: 3.5rem clamp(1.25rem, 5vw, 5rem) 3rem;
