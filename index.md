@@ -5,7 +5,7 @@ title: Digital Portfolio | Tiyani Ngwana
 
 <span id="top"></span>
 
-<section class="portfolio-section" id="student-details" markdown="1">
+<section class="portfolio-section" id="section-student-details" markdown="1">
 
 ## 👤 Student Details
 
@@ -18,7 +18,7 @@ title: Digital Portfolio | Tiyani Ngwana
 
 </section>
 
-<section class="portfolio-section" id="portfolio-contents" markdown="1">
+<section class="portfolio-section" id="section-portfolio-contents" markdown="1">
 
 ## 📋 Portfolio Contents
 
@@ -26,20 +26,20 @@ Select a section to move directly to its evidence.
 
 <div class="portfolio-contents" markdown="1">
 
-1. [GitHub Student Account](#github-account)
-2. [CV Coded In Markdown](#markdown-cv)
-3. [Markdown Coding Reflection](#cv-reflection)
-4. [Mock Interview Video](#mock-interview-video)
-5. [Mock Interview Reflection](#mock-interview-reflection)
-6. [Published On GitHub Pages](#github-pages-evidence)
-7. [GitHub Pages Reflection](#github-pages-reflection)
-8. [Selected Projects](#selected-projects)
+1. [GitHub Student Account](#section-github-account)
+2. [CV Coded In Markdown](#section-markdown-cv)
+3. [Markdown Coding Reflection](#section-cv-reflection)
+4. [Mock Interview Video](#section-mock-interview-video)
+5. [Mock Interview Reflection](#section-mock-interview-reflection)
+6. [Published On GitHub Pages](#section-github-pages-evidence)
+7. [GitHub Pages Reflection](#section-github-pages-reflection)
+8. [Selected Projects](#section-selected-projects)
 
 </div>
 
 </section>
 
-<section class="portfolio-section" id="github-account" markdown="1">
+<section class="portfolio-section" id="section-github-account" markdown="1">
 
 ## 1. 👨‍💻 GitHub Student Account
 
@@ -55,7 +55,7 @@ The account demonstrates the use of Git repositories, commit history, version co
 
 </section>
 
-<section class="portfolio-section" id="markdown-cv" markdown="1">
+<section class="portfolio-section" id="section-markdown-cv" markdown="1">
 
 ## 2. 📄 CV Coded In Markdown
 
@@ -143,7 +143,7 @@ Cloud Computing, Software Development and Applied AI.
 
 </section>
 
-<section class="portfolio-section" id="cv-reflection" markdown="1">
+<section class="portfolio-section" id="section-cv-reflection" markdown="1">
 
 ## 3. ✍️ Markdown Coding Reflection
 
@@ -177,7 +177,7 @@ The process improved my understanding of how Markdown structure supports profess
 
 </section>
 
-<section class="portfolio-section" id="mock-interview-video" markdown="1">
+<section class="portfolio-section" id="section-mock-interview-video" markdown="1">
 
 ## 4. 🎥 Mock Interview Video
 
@@ -189,7 +189,7 @@ The process improved my understanding of how Markdown structure supports profess
 
 </section>
 
-<section class="portfolio-section" id="mock-interview-reflection" markdown="1">
+<section class="portfolio-section" id="section-mock-interview-reflection" markdown="1">
 
 ## 5. 💬 Mock Interview Reflection
 
@@ -223,7 +223,7 @@ The reflection also gave me clear actions for future interviews. I will introduc
 
 </section>
 
-<section class="portfolio-section" id="github-pages-evidence" markdown="1">
+<section class="portfolio-section" id="section-github-pages-evidence" markdown="1">
 
 ## 6. 🌐 Published On GitHub Pages
 
@@ -241,7 +241,7 @@ The workflow checks out the repository, configures Pages, builds the Markdown po
 
 </section>
 
-<section class="portfolio-section" id="github-pages-reflection" markdown="1">
+<section class="portfolio-section" id="section-github-pages-reflection" markdown="1">
 
 ## 7. 📝 GitHub Pages Reflection
 
@@ -275,7 +275,7 @@ I gained practical experience with Jekyll, GitHub Actions permissions, build art
 
 </section>
 
-<section class="portfolio-section" id="selected-projects" markdown="1">
+<section class="portfolio-section" id="section-selected-projects" markdown="1">
 
 ## 8. 🚀 Selected Projects
 
