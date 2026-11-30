@@ -3,8 +3,6 @@ layout: default
 title: Digital Portfolio | Tiyani Ngwana
 ---
 
-<span id="top"></span>
-
 <section class="portfolio-section" id="section-student-details" markdown="1">
 
 ## 👤 Student Details
