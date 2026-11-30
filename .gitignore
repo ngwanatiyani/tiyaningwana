@@ -1,2 +1,4 @@
-/assets/
-/Mock-Interview/*.mp4
+/assets/video/
+/_site/
+/.jekyll-cache/
+/.sass-cache/
