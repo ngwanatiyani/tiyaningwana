@@ -5,11 +5,11 @@ title: Digital Portfolio | Tiyani Ngwana
 
 <span id="top"></span>
 
-# Digital Portfolio | Tiyani Ngwana
+# 💼 Digital Portfolio | Tiyani Ngwana
 
 > Project Presentation 3 evidence organised according to the assessment rubric.
 
-## Student Details
+## 👤 Student Details
 
 - **Name:** Tiyani Ngwana
 - **Student Number:** 231266731
@@ -20,7 +20,7 @@ title: Digital Portfolio | Tiyani Ngwana
 
 ---
 
-## Portfolio Contents
+## 📋 Portfolio Contents
 
 <div class="portfolio-contents" markdown="1">
 
@@ -37,9 +37,9 @@ title: Digital Portfolio | Tiyani Ngwana
 
 ---
 
-## 1. <img src="https://cdn.simpleicons.org/github/181717" alt="GitHub"> GitHub Student Account
+## 1. 👨‍💻 GitHub Student Account
 
-> **Rubric Requirement:** Provide evidence of an active GitHub student account.
+**Rubric Requirement:** Provide evidence of an active GitHub student account.
 
 - **GitHub Username:** `ngwanatiyani`
 - **Public Repositories:** [View Public Repositories](https://github.com/ngwanatiyani?tab=repositories&q=&type=public&language=&sort=)
@@ -51,9 +51,9 @@ The account demonstrates the use of Git repositories, commit history, version co
 
 ---
 
-## 2. <img src="https://cdn.simpleicons.org/markdown/000000" alt="Markdown"> CV Coded In Markdown
+## 2. 📄 CV Coded In Markdown
 
-> **Rubric Requirement:** Present a professional CV written using Markdown.
+**Rubric Requirement:** Present a professional CV written using Markdown.
 
 ### Tiyani Ngwana
 
@@ -137,9 +137,9 @@ Cloud Computing, Software Development and Applied AI.
 
 ---
 
-## 3. <img src="https://cdn.simpleicons.org/markdown/000000" alt="Markdown"> Markdown Coding Reflection
+## 3. ✍️ Markdown Coding Reflection
 
-> **Rubric Requirement:** Reflect on coding the CV in Markdown using the STAR method.
+**Rubric Requirement:** Reflect on coding the CV in Markdown using the STAR method.
 
 ### Situation
 
@@ -161,9 +161,9 @@ The CV is easy for both ATS software and human reviewers to scan. It communicate
 
 ---
 
-## 4. Mock Interview Video
+## 4. 🎥 Mock Interview Video
 
-> **Rubric Requirement:** Include a playable mock interview recording.
+**Rubric Requirement:** Include a playable mock interview recording.
 
 <video src="https://github.com/user-attachments/assets/e5db57bc-2c7c-4a2a-88cf-b46a11843e69" controls preload="metadata" playsinline></video>
 
@@ -171,9 +171,9 @@ The CV is easy for both ATS software and human reviewers to scan. It communicate
 
 ---
 
-## 5. Mock Interview Reflection
+## 5. 💬 Mock Interview Reflection
 
-> **Rubric Requirement:** Reflect on the mock interview experience using the STAR method.
+**Rubric Requirement:** Reflect on the mock interview experience using the STAR method.
 
 ### Situation
 
@@ -195,9 +195,9 @@ The recording loads with its correct duration and streams through visible player
 
 ---
 
-## 6. <img src="https://cdn.simpleicons.org/githubpages/222222" alt="GitHub Pages"> Published On GitHub Pages
+## 6. 🌐 Published On GitHub Pages
 
-> **Rubric Requirement:** Provide evidence of a working portfolio published through GitHub Pages.
+**Rubric Requirement:** Provide evidence of a working portfolio published through GitHub Pages.
 
 - **Live Portfolio:** [ngwanatiyani.github.io/tiyaningwana](https://ngwanatiyani.github.io/tiyaningwana/)
 - **Source Branch:** `main`
@@ -211,9 +211,9 @@ The workflow checks out the repository, configures Pages, builds the portfolio, 
 
 ---
 
-## 7. <img src="https://cdn.simpleicons.org/githubpages/222222" alt="GitHub Pages"> GitHub Pages Reflection
+## 7. 📝 GitHub Pages Reflection
 
-> **Rubric Requirement:** Reflect on using GitHub Pages using the STAR method.
+**Rubric Requirement:** Reflect on using GitHub Pages using the STAR method.
 
 ### Situation
 
@@ -235,11 +235,11 @@ The portfolio is available from a stable public address and the repository remai
 
 ---
 
-## 8. Selected Projects
+## 8. 🚀 Selected Projects
 
-> Practical software evidence demonstrating frontend development, data handling and deployment.
+**Project Evidence:** Practical software evidence demonstrating frontend development, data handling and deployment.
 
-### <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="JavaScript"> LulaSearch
+### 🔍 LulaSearch
 
 <img class="project-image" src="Projects/Images/LulaSearch-Home.png" alt="LulaSearch job-search landing page">
 
@@ -255,16 +255,21 @@ LulaSearch is a browser-based job-search platform focused on South African emplo
 
 #### Technologies
 
-<div class="tech-list">
-  <span>HTML5</span><span>CSS</span><span>Tailwind CSS</span><span>JavaScript</span><span>Adzuna REST API</span><span>Logo.dev</span><span>localStorage</span><span>Netlify</span>
-</div>
+- HTML5
+- CSS
+- Tailwind CSS
+- JavaScript
+- Adzuna REST API
+- Logo.dev
+- Browser localStorage
+- Netlify
 
 <div class="project-actions">
   <a class="project-button" href="https://lulasearch.netlify.app/home.html" target="_blank" rel="noreferrer">Open Live Website</a>
   <a class="project-button secondary" href="https://github.com/ngwanatiyani/lulasearch_updated" target="_blank" rel="noreferrer">View Source Repository</a>
 </div>
 
-### <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" alt="React"> ModuleTracker
+### 🎓 ModuleTracker
 
 <img class="project-image" src="Projects/Images/ModuleTracker-Home.png" alt="ModuleTracker academic success dashboard landing page">
 
@@ -280,9 +285,18 @@ ModuleTracker is an academic progress application designed for CPUT Applications
 
 #### Technologies
 
-<div class="tech-list">
-  <span>React 18</span><span>TypeScript</span><span>Vite</span><span>Tailwind CSS</span><span>Radix UI</span><span>React Router</span><span>Recharts</span><span>React Hook Form</span><span>Zod</span><span>Dialogflow</span><span>Supabase</span><span>Vercel</span>
-</div>
+- React 18
+- TypeScript
+- Vite
+- Tailwind CSS
+- Radix UI
+- React Router
+- Recharts
+- React Hook Form
+- Zod
+- Dialogflow
+- Supabase
+- Vercel
 
 <div class="project-actions">
   <a class="project-button" href="https://moduletracker.vercel.app/" target="_blank" rel="noreferrer">Open Live Website</a>
@@ -295,5 +309,3 @@ ModuleTracker is an academic progress application designed for CPUT Applications
 
 **Tiyani Ngwana**  
 Associate Software Developer
-
-*Technology icons supplied by Simple Icons and Devicon.*

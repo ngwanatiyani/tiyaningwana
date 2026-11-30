@@ -6,31 +6,31 @@
 :root {
   --portfolio-ink: #172033;
   --portfolio-muted: #5d6879;
-  --portfolio-line: #dfe5ed;
   --portfolio-navy: #102a43;
   --portfolio-blue: #1769aa;
-  --portfolio-soft: #f5f8fc;
 }
 
 body {
   color: var(--portfolio-ink);
-  background: #f3f6fa;
+  background: #ffffff;
 }
 
 .page-header {
-  padding: 3.5rem 1rem 3rem;
+  width: 100%;
+  padding: 3.5rem clamp(1.25rem, 5vw, 5rem) 3rem;
   background-color: var(--portfolio-navy);
   background-image: linear-gradient(135deg, #0d2238, #174f7d 65%, #1c7a87);
 }
 
 .main-content {
-  max-width: 70rem;
-  margin: 2rem auto;
-  padding: clamp(1.5rem, 4vw, 3.5rem);
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  padding: 2.5rem clamp(1.25rem, 5vw, 5rem) 4rem;
   background: #ffffff;
-  border: 1px solid var(--portfolio-line);
-  border-radius: 18px;
-  box-shadow: 0 16px 42px rgba(16, 42, 67, 0.08);
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
 }
 
 .main-content h1,
@@ -46,61 +46,49 @@ body {
 }
 
 .main-content h2 {
-  margin-top: 3.5rem;
-  padding-bottom: 0.6rem;
-  border-bottom: 2px solid var(--portfolio-line);
+  margin-top: 3.75rem;
+  padding: 0;
+  border: 0;
 }
 
 .main-content h3 {
-  margin-top: 2rem;
-}
-
-.main-content h2 img,
-.main-content h3 img {
-  width: 1.3em;
-  height: 1.3em;
-  margin-right: 0.4rem;
-  vertical-align: -0.22em;
+  margin-top: 2.25rem;
 }
 
 .main-content p,
 .main-content li {
-  line-height: 1.75;
+  line-height: 1.78;
 }
 
 .main-content hr {
-  height: 1px;
-  margin: 3rem 0;
-  background: var(--portfolio-line);
+  display: none;
 }
 
 .main-content blockquote {
-  margin: 1rem 0 1.5rem;
-  padding: 0.9rem 1.1rem;
-  color: #314257;
-  background: #eef6ff;
-  border-left: 4px solid var(--portfolio-blue);
-  border-radius: 0 10px 10px 0;
+  margin: 0.8rem 0 1.4rem;
+  padding: 0;
+  color: var(--portfolio-muted);
+  background: transparent;
+  border: 0;
 }
 
 .main-content video {
   display: block;
   width: 100%;
-  max-width: 52rem;
-  margin: 1.5rem auto;
+  max-width: 60rem;
+  margin: 1.5rem 0;
   background: #000000;
-  border-radius: 14px;
-  box-shadow: 0 14px 34px rgba(9, 19, 31, 0.18);
+  border-radius: 10px;
 }
 
 .project-image {
   display: block;
   width: 100%;
-  max-width: 58rem;
-  margin: 1.25rem auto 1.75rem;
-  border: 1px solid var(--portfolio-line);
-  border-radius: 14px;
-  box-shadow: 0 10px 28px rgba(16, 42, 67, 0.1);
+  max-width: 62rem;
+  margin: 1.25rem 0 1.75rem;
+  border: 0;
+  border-radius: 10px;
+  box-shadow: none;
 }
 
 .main-content a {
@@ -115,8 +103,8 @@ body {
 
 .portfolio-contents {
   columns: 2;
-  column-gap: 2.5rem;
-  margin: 1.25rem 0;
+  column-gap: 3rem;
+  margin: 1.25rem 0 2rem;
 }
 
 .portfolio-contents li {
@@ -125,7 +113,7 @@ body {
 }
 
 .back-top {
-  margin-top: 2.2rem;
+  margin: 2.5rem 0 0;
   text-align: right;
 }
 
@@ -136,7 +124,7 @@ body {
   color: #ffffff !important;
   text-decoration: none;
   background: var(--portfolio-blue);
-  border-radius: 9px;
+  border-radius: 8px;
 }
 
 .back-top a:hover,
@@ -149,38 +137,30 @@ body {
 .project-button.secondary {
   color: var(--portfolio-blue) !important;
   background: #ffffff;
-  border: 1px solid var(--portfolio-blue);
+  outline: 1px solid var(--portfolio-blue);
+}
+
+.project-button.secondary:hover,
+.project-button.secondary:focus {
+  color: #ffffff !important;
+  background: var(--portfolio-navy);
+  outline-color: var(--portfolio-navy);
 }
 
 .project-actions {
   display: flex;
   flex-wrap: wrap;
   gap: 0.75rem;
-  margin: 1.3rem 0 2rem;
-}
-
-.tech-list {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.55rem;
-  margin: 1rem 0 1.5rem;
-}
-
-.tech-list span {
-  padding: 0.35rem 0.65rem;
-  color: #25465f;
-  background: var(--portfolio-soft);
-  border: 1px solid #d8e4ee;
-  border-radius: 999px;
-  font-size: 0.9rem;
-  font-weight: 700;
+  margin: 1.4rem 0 2.5rem;
 }
 
 @media screen and (max-width: 48rem) {
+  .page-header {
+    padding: 2.5rem 1.1rem 2rem;
+  }
+
   .main-content {
-    margin: 0;
-    border: 0;
-    border-radius: 0;
+    padding: 2rem 1.1rem 3rem;
   }
 
   .portfolio-contents {
