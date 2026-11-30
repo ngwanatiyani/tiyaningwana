@@ -83,7 +83,6 @@
     }
 
     .student-grid,
-    .stat-grid,
     .skill-grid,
     .reflection-grid,
     .evidence-grid {
@@ -92,7 +91,6 @@
     }
 
     .student-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); margin-top: 34px; }
-    .stat-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
     .skill-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .reflection-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .evidence-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -113,6 +111,62 @@
       letter-spacing: 0.1em;
       text-transform: uppercase;
     }
+
+    .contents {
+      margin-top: 30px;
+      padding: clamp(26px, 4vw, 42px);
+      background: var(--panel);
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      box-shadow: var(--shadow);
+    }
+
+    .contents h2 { margin-bottom: 8px; }
+    .contents > p { color: var(--muted); }
+
+    .contents-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+      margin-top: 22px;
+    }
+
+    .contents-link {
+      display: grid;
+      grid-template-columns: 42px 1fr;
+      gap: 4px 12px;
+      padding: 16px;
+      color: var(--ink);
+      text-decoration: none;
+      background: #f9fbfd;
+      border: 1px solid var(--line);
+      border-radius: 13px;
+      transition: border-color 160ms ease, transform 160ms ease, box-shadow 160ms ease;
+    }
+
+    .contents-link:hover,
+    .contents-link:focus-visible {
+      border-color: #8db8d9;
+      outline: none;
+      transform: translateY(-2px);
+      box-shadow: 0 10px 24px rgba(16, 42, 67, 0.08);
+    }
+
+    .contents-number {
+      display: grid;
+      grid-row: 1 / span 2;
+      width: 38px;
+      height: 38px;
+      color: #ffffff;
+      background: var(--navy);
+      border-radius: 10px;
+      place-items: center;
+      font-size: 0.85rem;
+      font-weight: 800;
+    }
+
+    .contents-link strong { line-height: 1.25; }
+    .contents-link small { color: var(--muted); }
 
     .section {
       margin-top: 30px;
@@ -159,17 +213,14 @@
 
     .evidence-card,
     .skill-card,
-    .reflection-card,
-    .stat,
-    .project-meta {
+    .reflection-card {
       padding: 20px;
       background: #f9fbfd;
       border: 1px solid var(--line);
       border-radius: 14px;
     }
 
-    .evidence-card strong,
-    .stat strong {
+    .evidence-card strong {
       display: block;
       margin-bottom: 4px;
       color: var(--navy);
@@ -192,10 +243,6 @@
     }
 
     .contact-line span { white-space: nowrap; }
-
-    .stat { text-align: center; }
-    .stat strong { font-size: 1.55rem; }
-    .stat span { color: var(--muted); font-size: 0.92rem; }
 
     .skill-card h4 { color: var(--navy); }
     .skill-card p { color: var(--muted); }
@@ -292,6 +339,62 @@
       font-weight: 700;
     }
 
+    .project-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 22px;
+    }
+
+    .button,
+    .back-top {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 10px 15px;
+      color: #ffffff;
+      text-decoration: none;
+      background: var(--blue);
+      border: 1px solid var(--blue);
+      border-radius: 10px;
+      font-weight: 750;
+      transition: background 160ms ease, border-color 160ms ease, transform 160ms ease;
+    }
+
+    .button:hover,
+    .button:focus-visible,
+    .back-top:hover,
+    .back-top:focus-visible {
+      background: var(--navy);
+      border-color: var(--navy);
+      outline: none;
+      transform: translateY(-1px);
+    }
+
+    .button.secondary {
+      color: var(--blue);
+      background: #ffffff;
+    }
+
+    .button.secondary:hover,
+    .button.secondary:focus-visible {
+      color: #ffffff;
+      background: var(--navy);
+    }
+
+    .back-top-wrap {
+      display: flex;
+      justify-content: flex-end;
+      margin-top: 34px;
+      padding-top: 22px;
+      border-top: 1px solid var(--line);
+    }
+
+    .back-top {
+      padding: 8px 13px;
+      font-size: 0.88rem;
+    }
+
     .footer {
       margin-top: 34px;
       padding: 28px;
@@ -303,15 +406,17 @@
 
     @media (max-width: 760px) {
       .page { width: min(100% - 20px, 1100px); margin-top: 10px; }
-      .hero, .section { border-radius: 16px; }
-      .student-grid, .stat-grid, .skill-grid, .reflection-grid, .evidence-grid, .feature-grid { grid-template-columns: 1fr; }
+      .hero, .contents, .section { border-radius: 16px; }
+      .student-grid, .contents-grid, .skill-grid, .reflection-grid, .evidence-grid, .feature-grid { grid-template-columns: 1fr; }
       .section-head { gap: 12px; }
       .section-number { flex-basis: 38px; width: 38px; height: 38px; }
       .contact-line { flex-direction: column; gap: 6px; }
+      .project-actions { flex-direction: column; }
+      .button { width: 100%; }
     }
   </style>
 </head>
-<body>
+<body id="top">
   <main class="page">
     <header class="hero">
       <p class="eyebrow">Project Presentation 3</p>
@@ -319,7 +424,7 @@
         <img src="https://cdn.simpleicons.org/github/ffffff" alt="GitHub">
         <h1>Digital Portfolio</h1>
       </div>
-      <p class="hero-copy">A complete, one-page record of my work readiness, professional experience, reflections and software projects.</p>
+      <p class="hero-copy">A clear record of my work readiness, work experience, reflections and software projects.</p>
 
       <div class="student-grid">
         <div class="student-item"><span class="label">Student</span>Tiyani Ngwana</div>
@@ -330,6 +435,21 @@
         <div class="student-item"><span class="label">Module Code</span>PRP372S</div>
       </div>
     </header>
+
+    <nav class="contents" aria-label="Portfolio contents">
+      <h2>Portfolio Contents</h2>
+      <p>Select a section to move directly to its evidence.</p>
+      <div class="contents-grid">
+        <a class="contents-link" href="#github-account"><span class="contents-number">01</span><strong>GitHub Account</strong><small>Student account evidence</small></a>
+        <a class="contents-link" href="#cv"><span class="contents-number">02</span><strong>Markdown CV</strong><small>Summary, skills and work experience</small></a>
+        <a class="contents-link" href="#cv-reflection"><span class="contents-number">03</span><strong>CV Reflection</strong><small>STAR reflection on Markdown</small></a>
+        <a class="contents-link" href="#interview-video"><span class="contents-number">04</span><strong>Mock Interview</strong><small>Playable video evidence</small></a>
+        <a class="contents-link" href="#interview-reflection"><span class="contents-number">05</span><strong>Interview Reflection</strong><small>STAR reflection on the experience</small></a>
+        <a class="contents-link" href="#pages-evidence"><span class="contents-number">06</span><strong>GitHub Pages</strong><small>Deployment evidence</small></a>
+        <a class="contents-link" href="#pages-reflection"><span class="contents-number">07</span><strong>Pages Reflection</strong><small>STAR reflection on publishing</small></a>
+        <a class="contents-link" href="#projects"><span class="contents-number">08</span><strong>Selected Projects</strong><small>LulaSearch and ModuleTracker</small></a>
+      </div>
+    </nav>
 
     <section class="section" id="github-account">
       <div class="section-head">
@@ -361,6 +481,7 @@
           Git repositories, commit history and Markdown documentation.
         </div>
       </div>
+      <div class="back-top-wrap"><a class="back-top" href="#top">Back To Top</a></div>
     </section>
 
     <section class="section" id="cv">
@@ -385,12 +506,6 @@
 
       <h3 class="mini-title">Summary</h3>
       <p>Final-year ICT Applications Development student and former Software Developer Associate with experience building full-stack web applications, investigating reported defects and verifying fixes before closure. Skilled in Java, Spring Boot, MySQL, React, Node.js and REST APIs. Experienced in Git-based collaboration, preliminary software testing and technical support. Developing further capability in AWS cloud services and AI-assisted development. Seeking an IT or software development role where I can contribute practical problem-solving, reliable delivery and continuous learning.</p>
-
-      <div class="stat-grid">
-        <div class="stat"><strong>100+</strong><span>Participants Supported</span></div>
-        <div class="stat"><strong>3×</strong><span>AWS Card Clash Winner</span></div>
-        <div class="stat"><strong>12 Months</strong><span>AWS Kiro Startup Funding</span></div>
-      </div>
 
       <h3 class="mini-title">Core Skills</h3>
       <div class="skill-grid">
@@ -443,6 +558,7 @@
       <h3 class="mini-title">References</h3>
       <p><strong>Afika Maliwa</strong> — Talent Developer, Capaciti — 021 032 1108</p>
       <p><strong>Pauline Matjeke</strong> — Huawei HR — 087 728 0214</p>
+      <div class="back-top-wrap"><a class="back-top" href="#top">Back To Top</a></div>
     </section>
 
     <section class="section" id="cv-reflection">
@@ -472,9 +588,10 @@
         </article>
         <article class="reflection-card">
           <h3>Result</h3>
-          <p>The CV is now easy for both ATS software and human reviewers to scan. It communicates my skills and experience clearly and can be updated as I complete my diploma and gain more professional experience.</p>
+          <p>The CV is now easy for both ATS software and human reviewers to scan. It communicates my skills and experience clearly and can be updated as I complete my diploma and gain more work experience.</p>
         </article>
       </div>
+      <div class="back-top-wrap"><a class="back-top" href="#top">Back To Top</a></div>
     </section>
 
     <section class="section" id="interview-video">
@@ -489,6 +606,7 @@
       <div class="video-shell">
         <video src="https://github.com/user-attachments/assets/e5db57bc-2c7c-4a2a-88cf-b46a11843e69" controls preload="metadata" playsinline></video>
       </div>
+      <div class="back-top-wrap"><a class="back-top" href="#top">Back To Top</a></div>
     </section>
 
     <section class="section" id="interview-reflection">
@@ -518,6 +636,7 @@
           <p>The recording now loads with its correct duration and streams through visible player controls. I also learned to structure future answers around context, personal action and measurable results.</p>
         </article>
       </div>
+      <div class="back-top-wrap"><a class="back-top" href="#top">Back To Top</a></div>
     </section>
 
     <section class="section" id="pages-evidence">
@@ -539,6 +658,7 @@
         <div class="evidence-card"><strong>Workflow</strong><code>.github/workflows/jekyll-gh-pages.yml</code></div>
       </div>
       <p style="margin-top: 20px;">The workflow checks out the repository, configures Pages, builds the portfolio, uploads the site artifact and deploys it to the <code>github-pages</code> environment.</p>
+      <div class="back-top-wrap"><a class="back-top" href="#top">Back To Top</a></div>
     </section>
 
     <section class="section" id="pages-reflection">
@@ -571,6 +691,7 @@
           <p>The portfolio is available from a stable public address and the repository remains its source of truth. I gained practical experience with Jekyll, workflow permissions, artifacts and deployment verification.</p>
         </article>
       </div>
+      <div class="back-top-wrap"><a class="back-top" href="#top">Back To Top</a></div>
     </section>
 
     <section class="section" id="projects">
@@ -605,9 +726,9 @@
           <span>HTML5</span><span>CSS</span><span>Tailwind CSS</span><span>JavaScript</span><span>Adzuna REST API</span><span>Logo.dev</span><span>localStorage</span><span>Netlify</span>
         </div>
 
-        <div class="project-meta" style="margin-top: 22px;">
-          <strong>Live:</strong> <span class="plain-url">lulasearch.netlify.app/home.html</span><br>
-          <strong>Source:</strong> <span class="plain-url">github.com/ngwanatiyani/lulasearch_updated</span>
+        <div class="project-actions">
+          <a class="button" href="https://lulasearch.netlify.app/home.html" target="_blank" rel="noreferrer">Open Live Website</a>
+          <a class="button secondary" href="https://github.com/ngwanatiyani/lulasearch_updated" target="_blank" rel="noreferrer">View Source Repository</a>
         </div>
       </article>
 
@@ -634,11 +755,12 @@
           <span>React 18</span><span>TypeScript</span><span>Vite</span><span>Tailwind CSS</span><span>Radix UI</span><span>React Router</span><span>Recharts</span><span>React Hook Form</span><span>Zod</span><span>Dialogflow</span><span>Supabase</span><span>Vercel</span>
         </div>
 
-        <div class="project-meta" style="margin-top: 22px;">
-          <strong>Live:</strong> <span class="plain-url">moduletracker.vercel.app</span><br>
-          <strong>Source:</strong> <span class="plain-url">github.com/ngwanatiyani/moduletracker2.0</span>
+        <div class="project-actions">
+          <a class="button" href="https://moduletracker.vercel.app/" target="_blank" rel="noreferrer">Open Live Website</a>
+          <a class="button secondary" href="https://github.com/ngwanatiyani/moduletracker2.0" target="_blank" rel="noreferrer">View Source Repository</a>
         </div>
       </article>
+      <div class="back-top-wrap"><a class="back-top" href="#top">Back To Top</a></div>
     </section>
 
     <footer class="footer">
