@@ -30,11 +30,25 @@ body {
   width: 100%;
   max-width: none;
   margin: 0;
-  padding: 2.5rem clamp(1.25rem, 5vw, 5rem) 4rem;
+  padding: 0;
   background: #ffffff;
   border: 0;
   border-radius: 0;
   box-shadow: none;
+}
+
+.portfolio-section {
+  width: 100%;
+  padding: 3.25rem clamp(1.25rem, 5vw, 5rem);
+  background: #ffffff;
+}
+
+.portfolio-section:nth-of-type(even) {
+  background: #f6f8fb;
+}
+
+.portfolio-section > h2:first-child {
+  margin-top: 0;
 }
 
 .main-content h1,
@@ -79,7 +93,7 @@ body {
 .main-content video {
   display: block;
   width: 100%;
-  max-width: 60rem;
+  max-width: none;
   margin: 1.5rem 0;
   background: #000000;
   border-radius: 10px;
@@ -88,7 +102,7 @@ body {
 .project-image {
   display: block;
   width: 100%;
-  max-width: 62rem;
+  max-width: none;
   margin: 1.25rem 0 1.75rem;
   border: 0;
   border-radius: 10px;
@@ -164,7 +178,11 @@ body {
   }
 
   .main-content {
-    padding: 2rem 1.1rem 3rem;
+    padding: 0;
+  }
+
+  .portfolio-section {
+    padding: 2.5rem 1.1rem;
   }
 
   .portfolio-contents {

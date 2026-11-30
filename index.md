@@ -5,6 +5,8 @@ title: Digital Portfolio | Tiyani Ngwana
 
 <span id="top"></span>
 
+<section class="portfolio-section" id="student-details" markdown="1">
+
 ## 👤 Student Details
 
 - **Name:** Tiyani Ngwana
@@ -14,24 +16,30 @@ title: Digital Portfolio | Tiyani Ngwana
 - **Module:** Project Presentation 3
 - **Module Code:** PRP372S
 
----
+</section>
+
+<section class="portfolio-section" id="portfolio-contents" markdown="1">
 
 ## 📋 Portfolio Contents
 
+Select a section to move directly to its evidence.
+
 <div class="portfolio-contents" markdown="1">
 
-1. [GitHub Student Account](#1-github-student-account)
-2. [CV Coded In Markdown](#2-cv-coded-in-markdown)
-3. [Markdown Coding Reflection](#3-markdown-coding-reflection)
-4. [Mock Interview Video](#4-mock-interview-video)
-5. [Mock Interview Reflection](#5-mock-interview-reflection)
-6. [Published On GitHub Pages](#6-published-on-github-pages)
-7. [GitHub Pages Reflection](#7-github-pages-reflection)
-8. [Selected Projects](#8-selected-projects)
+1. [GitHub Student Account](#github-account)
+2. [CV Coded In Markdown](#markdown-cv)
+3. [Markdown Coding Reflection](#cv-reflection)
+4. [Mock Interview Video](#mock-interview-video)
+5. [Mock Interview Reflection](#mock-interview-reflection)
+6. [Published On GitHub Pages](#github-pages-evidence)
+7. [GitHub Pages Reflection](#github-pages-reflection)
+8. [Selected Projects](#selected-projects)
 
 </div>
 
----
+</section>
+
+<section class="portfolio-section" id="github-account" markdown="1">
 
 ## 1. 👨‍💻 GitHub Student Account
 
@@ -45,7 +53,9 @@ The account demonstrates the use of Git repositories, commit history, version co
 
 <p class="back-top"><a href="#top">Back To Top</a></p>
 
----
+</section>
+
+<section class="portfolio-section" id="markdown-cv" markdown="1">
 
 ## 2. 📄 CV Coded In Markdown
 
@@ -131,7 +141,9 @@ Cloud Computing, Software Development and Applied AI.
 
 <p class="back-top"><a href="#top">Back To Top</a></p>
 
----
+</section>
+
+<section class="portfolio-section" id="cv-reflection" markdown="1">
 
 ## 3. ✍️ Markdown Coding Reflection
 
@@ -139,23 +151,33 @@ Cloud Computing, Software Development and Applied AI.
 
 ### Situation
 
-I needed to combine my education, technical skills, work experience, projects and achievements into a professional digital CV. The document had to work inside GitHub and remain easy for recruiters and applicant tracking systems to read.
+I needed to combine my education, technical skills, work experience, projects and achievements into a professional digital CV. The information came from different parts of my studies and employment history, so the content needed a clear structure that a recruiter could understand quickly.
+
+The CV also had to work inside GitHub and remain readable by applicant tracking systems. Earlier visual layouts used tables and decorative structures that looked organised but could make automated scanning less reliable.
 
 ### Task
 
-I had to create a concise Markdown CV with a single-column structure, standard headings, relevant technical keywords and clear evidence of practical work.
+I had to create a concise Markdown CV with a single-column layout, standard headings and relevant technical keywords. The document needed to present my responsibilities and achievements accurately while connecting my skills to practical project evidence.
+
+I also needed to keep the CV easy to update as I complete my diploma, add projects and gain further work experience.
 
 ### Action
 
-I removed tables, graphics and numbering from the CV. I used ATS-friendly headings, plain-text contact details, action-led experience bullets and searchable technology terms. I separated the projects, placed high school before university and retained measurable achievements.
+I removed tables, graphics and numbered CV sections. I used ATS-friendly headings, plain-text contact details, action-led experience bullets and searchable terms such as Java, Spring Boot, React, MySQL, REST APIs and testing.
+
+I separated LulaSearch and ModuleTracker, placed high school before university, removed the certifications section and retained measurable achievements. I reviewed each heading and bullet to remove unnecessary wording and keep the content relevant to software development roles.
 
 ### Result
 
-The CV is easy for both ATS software and human reviewers to scan. It communicates my skills and experience clearly and can be updated as I complete my diploma and gain more work experience.
+The CV is easier for both ATS software and human reviewers to scan. Contact details, skills, work experience, education, projects and achievements appear in a predictable order without complex visual elements.
+
+The process improved my understanding of how Markdown structure supports professional communication. I can now maintain the CV in the repository and update it without changing its overall design.
 
 <p class="back-top"><a href="#top">Back To Top</a></p>
 
----
+</section>
+
+<section class="portfolio-section" id="mock-interview-video" markdown="1">
 
 ## 4. 🎥 Mock Interview Video
 
@@ -165,7 +187,9 @@ The CV is easy for both ATS software and human reviewers to scan. It communicate
 
 <p class="back-top"><a href="#top">Back To Top</a></p>
 
----
+</section>
+
+<section class="portfolio-section" id="mock-interview-reflection" markdown="1">
 
 ## 5. 💬 Mock Interview Reflection
 
@@ -173,23 +197,33 @@ The CV is easy for both ATS software and human reviewers to scan. It communicate
 
 ### Situation
 
-I completed a recorded mock interview to practise presenting my education, software development experience and technical knowledge. Earlier submissions also showed that the evidence needed a reliable embedded player.
+I completed a recorded mock interview to practise presenting my education, work experience and technical knowledge in a professional setting. The interview required me to explain how my studies, Capaciti experience, Huawei role and software projects prepare me for an IT position.
+
+Earlier portfolio versions also showed that the video evidence needed a reliable player. A repository upload displayed a `0:00` duration, which meant the recording and its technical presentation both required attention.
 
 ### Task
 
-I needed to connect my answers to examples from Capaciti, Huawei, LulaSearch and ModuleTracker while ensuring that the recording played directly inside the portfolio.
+I needed to give concise answers supported by practical examples instead of only listing technologies. Each answer had to show the context, my individual contribution and the result of my work.
+
+I also needed to make the replacement recording play directly in the repository and on GitHub Pages with a correct duration, suitable size and visible controls.
 
 ### Action
 
-I reviewed the recording for clarity and concision. I repaired the MP4 structure so that its duration loads immediately, retained the correct 16:9 view and used a GitHub-hosted H.264 and AAC video attachment.
+I reviewed the interview and identified examples for teamwork, defect investigation, user support, API integration and academic progress tracking. I used Capaciti, Huawei, LulaSearch and ModuleTracker to connect technical claims to real activities.
+
+For the video evidence, I checked the recording's codecs, preserved the 16:9 view and repaired the MP4 structure so its metadata loads before the complete file. I then embedded the GitHub-hosted H.264 and AAC attachment in the portfolio and verified playback in a browser.
 
 ### Result
 
-The recording loads with its correct duration and streams through visible player controls. I also learned to structure future interview answers around context, personal action and measurable results.
+The recording loads with its correct duration and streams through visible play, pause, volume, timeline and full-screen controls. The evidence can be viewed without downloading a large repository file.
+
+The reflection also gave me clear actions for future interviews. I will introduce project examples earlier, keep answers focused and explain my personal contribution and measurable outcomes more clearly.
 
 <p class="back-top"><a href="#top">Back To Top</a></p>
 
----
+</section>
+
+<section class="portfolio-section" id="github-pages-evidence" markdown="1">
 
 ## 6. 🌐 Published On GitHub Pages
 
@@ -201,11 +235,13 @@ The recording loads with its correct duration and streams through visible player
 - **Workflow:** `.github/workflows/jekyll-gh-pages.yml`
 - **Deployment Environment:** `github-pages`
 
-The workflow checks out the repository, configures Pages, builds the portfolio, uploads the site artifact and deploys it automatically.
+The workflow checks out the repository, configures Pages, builds the Markdown portfolio, uploads the site artifact and deploys it automatically.
 
 <p class="back-top"><a href="#top">Back To Top</a></p>
 
----
+</section>
+
+<section class="portfolio-section" id="github-pages-reflection" markdown="1">
 
 ## 7. 📝 GitHub Pages Reflection
 
@@ -213,23 +249,33 @@ The workflow checks out the repository, configures Pages, builds the portfolio, 
 
 ### Situation
 
-The assessment required a public portfolio containing the Markdown CV, reflections, interview evidence and projects. The site also needed a repeatable deployment process.
+The assessment required a public portfolio containing the Markdown CV, reflections, interview evidence and software projects. The site needed to be available through a stable URL and remain consistent with the repository content.
+
+A repeatable deployment process was important because the portfolio changed several times while the evidence, video and presentation were improved.
 
 ### Task
 
-I had to publish a stable public site from the repository and ensure that future changes to the `main` branch could update the portfolio reliably.
+I had to publish the Markdown portfolio from the `main` branch and ensure that future changes could be rebuilt without manually uploading a new website. The deployed page needed to show every rubric section and keep the interview video working.
+
+I also had to confirm that navigation, project images, external project buttons and responsive presentation worked after deployment.
 
 ### Action
 
-I configured a GitHub Actions workflow that checks out the repository, builds the site with Jekyll, uploads the artifact and deploys it with limited Pages permissions. I then verified the live content and video.
+I configured a GitHub Actions workflow that checks out the repository, configures Pages, builds the site with Jekyll, uploads the generated artifact and deploys it with limited Pages permissions.
+
+After each important change, I checked the workflow result and opened the live site in a browser. I tested the contents navigation, Back To Top controls, project links, images and video playback rather than assuming that a successful commit guaranteed a usable site.
 
 ### Result
 
-The portfolio is available from a stable public address and the repository remains its source of truth. I gained practical experience with Jekyll, workflow permissions, artifacts and deployment verification.
+The portfolio is available from a stable public GitHub Pages address and the repository remains its source of truth. Updates to `main` can be processed through the same workflow, which makes the portfolio easier to maintain.
+
+I gained practical experience with Jekyll, GitHub Actions permissions, build artifacts, responsive presentation and post-deployment verification. The final site presents all assessment evidence in clearly separated full-width sections.
 
 <p class="back-top"><a href="#top">Back To Top</a></p>
 
----
+</section>
+
+<section class="portfolio-section" id="selected-projects" markdown="1">
 
 ## 8. 🚀 Selected Projects
 
@@ -300,3 +346,5 @@ ModuleTracker is an academic progress application designed for CPUT Applications
 </div>
 
 <p class="back-top"><a href="#top">Back To Top</a></p>
+
+</section>
